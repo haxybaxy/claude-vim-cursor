@@ -1,0 +1,52 @@
+{
+  "name": "vim-cursor",
+  "version": "0.1.0",
+  "description": "Terminal cursor shape that follows Claude Code's vim mode: bar in INSERT, block in NORMAL, underline in VISUAL.",
+  "author": {
+    "name": "haxybaxy"
+  },
+  "userConfig": {
+    "insert": {
+      "type": "string",
+      "title": "INSERT cursor",
+      "description": "Cursor shape in INSERT mode",
+      "options": [
+        "bar",
+        "blinking bar",
+        "block",
+        "blinking block",
+        "underline",
+        "blinking underline"
+      ],
+      "default": "bar"
+    },
+    "normal": {
+      "type": "string",
+      "title": "NORMAL cursor",
+      "description": "Cursor shape in NORMAL mode",
+      "options": [
+        "bar",
+        "blinking bar",
+        "block",
+        "blinking block",
+        "underline",
+        "blinking underline"
+      ],
+      "default": "block"
+    },
+    "visual": {
+      "type": "string",
+      "title": "VISUAL cursor",
+      "description": "Cursor shape in VISUAL and VISUAL LINE mode",
+      "options": [
+        "bar",
+        "blinking bar",
+        "block",
+        "blinking block",
+        "underline",
+        "blinking underline"
+      ],
+      "default": "underline"
+    }
+  }
+}

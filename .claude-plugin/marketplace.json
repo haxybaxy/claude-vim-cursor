@@ -1,0 +1,13 @@
+{
+  "name": "claude-vim-cursor",
+  "description": "Terminal cursor shape that follows Claude Code's vim mode.",
+  "owner": {
+    "name": "haxybaxy"
+  },
+  "plugins": [
+    {
+      "name": "vim-cursor",
+      "source": "./"
+    }
+  ]
+}
