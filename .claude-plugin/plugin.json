@@ -5,6 +5,8 @@
   "author": {
     "name": "haxybaxy"
   },
+  "license": "MIT",
+  "repository": "https://github.com/haxybaxy/claude-vim-cursor",
   "userConfig": {
     "insert": {
       "type": "string",

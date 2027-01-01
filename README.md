@@ -104,3 +104,7 @@ claude plugin test .           # unit tests
 python3 test/e2e.py            # real claude in a pty, with timings; no model calls
 tsc --noEmit -p .              # after the plugin has loaded once (writes its types)
 ```
+
+## License
+
+[MIT](LICENSE)
