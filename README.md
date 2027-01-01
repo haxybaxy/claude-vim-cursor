@@ -1,7 +1,11 @@
 # vim-cursor
 
+https://github.com/user-attachments/assets/534e6ac8-bfc7-46d4-b7c4-fe385ccece91
+
 Changes your terminal cursor to match Claude Code's vim mode: bar in INSERT,
-block in NORMAL, underline in VISUAL.
+block in NORMAL, underline in VISUAL. 
+
+Claude Code does not send any cursor escape sequences for vim mode changes, so you can use this until the behavior gets implemented.
 
 ## Install
 
