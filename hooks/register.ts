@@ -12,10 +12,13 @@ const SHAPES: Record<string, number> = {
 const TERMINAL_DEFAULT = 0
 
 // A child process has no /dev/tty here, so find the terminal of the nearest
-// ancestor that has one: the claude process.
+// ancestor that has one: the claude process. /proc comes first because minimal
+// Linux images have no ps, or one without -p.
 const FIND_TTY = `p=$PPID
-while [ "\${p:-0}" -gt 1 ]; do
-  set -- $(ps -o tty=,ppid= -p "$p")
+while [ "\${p:-0}" -gt 0 ]; do
+  t=$(readlink "/proc/$p/fd/1" 2>/dev/null)
+  case $t in /dev/pts/*|/dev/tty*) echo "$t"; exit;; esac
+  set -- $(ps -o tty= -o ppid= -p "$p" 2>/dev/null)
   case $1 in [a-z]*) echo "/dev/$1"; exit;; esac
   p=$2
 done`
